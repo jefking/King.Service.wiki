@@ -1,9 +1,11 @@
 King.Azure.BackgroundWorker
 ============
 
-Simple Service Scheduling for Azure; meant to be used in background worker roles.
+Task scheduling for Azure; use with worker roles for running background processing tasks.
+- Create a task to initialize your environment
 - Create a task that runs every X amount of time per instance
 - Create a task that runs every X amount of time across any number of instances
+- [Example Project](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Worker)
 
 ## NuGet
 [Add via NuGet](https://www.nuget.org/packages/King.Service)
@@ -11,29 +13,29 @@ Simple Service Scheduling for Azure; meant to be used in background worker roles
 PM> Install-Package King.Service
 ```
 ## Examples
-### Initialize <sub><sup>(Used only by CoordinatedManager)</sub></sup>
+### [Initialization Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/InitTask.cs)
 ```
-var connectionString = Configuration["Key"];
-var core = new ScheduledTaskCore(TimeSpan.FromHours(100), connectionString);
-core.InitializeTable();
-```
-### Implement Repetitive Task
-```
-class MyTask : Manager
+class MyTask : InitializeTask
 {
-	public MyTask()
-		: base(15, 60)
+	public virtual void Run()
 	{
+		//Initialize one time resource.
 	}
+}
+```
+### [Repetitive Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Task.cs)
+```
+class MyTask : TaskManager
+{
 	public virtual void Run()
 	{
 		//Process background work here.
 	}
 }
 ```
-### Implement Coordinated Task
+### [Coordinated Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Coordinated.cs)
 ```
-class MyTask : CoordinatedManager
+class MyTask : CoordinatedTask
 {
 	public MyTask()
 		: base("Storage Account for Coordination between Instances", 60)
@@ -45,11 +47,58 @@ class MyTask : CoordinatedManager
 	}
 }
 ```
-## Demo Project
-[Azure Project](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Azure.Demo)
+### [Initialize Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Factory.cs)
+```
+class Factory : TaskFactory
+{
+    public override IEnumerable<IRunnable> Tasks(object passthrough)
+    {
+		var tasks = new List<IRunnable>();
+		// Initialization Task(s)
+		tasks.Add(new InitTask());
 
-[Worker Role](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Worker)
+		//Task(s)
+		tasks.Add(new Task());
 
+		//Cordinated Tasks between Instances
+
+		var task = new Coordinated();
+		// Add once to ensure that Table is created for Instances to communicate with
+		tasks.Add(task.InitializeTask());
+
+		// Add your coordinated task(s)
+		tasks.Add(task);
+            
+		return tasks;
+    }
+}
+```
+### [Worker Role](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/WorkerRole.cs)
+```
+public class WorkerRole : RoleEntryPoint
+{
+    private readonly RoleServiceManager manager = new RoleServiceManager(new Factory());
+
+    public override void Run()
+    {
+        this.manager.Run();
+
+        base.Run();
+    }
+
+    public override bool OnStart()
+    {
+        return this.manager.OnStart();
+    }
+
+    public override void OnStop()
+    {
+        this.manager.OnStop();
+
+        base.OnStop();
+    }
+}
+```
 ## Contributing
 
 Contributions are always welcome. If you have find any issues, please report them to the [Github Issues Tracker](https://github.com/jefking/King.Azure.BackgroundWorker/issues?sort=created&direction=desc&state=open).
