@@ -12,7 +12,7 @@ Task scheduling for Azure; use with worker roles for running background processi
 ```
 PM> Install-Package King.Service
 ```
-## Examples
+## Sample Code
 ### [Initialization Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/InitTask.cs)
 ```
 class MyTask : InitializeTask
@@ -38,7 +38,7 @@ class MyTask : TaskManager
 class MyTask : CoordinatedTask
 {
 	public MyTask()
-		: base("Storage Account for Coordination between Instances", 60)
+		: base("Storage Account for Coordination between Instances")
 	{
 	}
 	public virtual void Run()
@@ -47,7 +47,7 @@ class MyTask : CoordinatedTask
 	}
 }
 ```
-### [Initialize Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Factory.cs)
+### [Initialize Tasks](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Factory.cs)
 ```
 class Factory : TaskFactory
 {
@@ -77,7 +77,7 @@ class Factory : TaskFactory
 ```
 public class WorkerRole : RoleEntryPoint
 {
-    private readonly RoleServiceManager manager = new RoleServiceManager(new Factory());
+    private RoleTaskManager manager = new RoleTaskManager(new Factory());
 
     public override void Run()
     {
