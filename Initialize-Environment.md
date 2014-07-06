@@ -2,10 +2,10 @@ One of the best pieces of this framework is to enable you to isolate the creatio
 
 # Table Storage
 Initialize Table; creates table if it doesn't already exist
-`
+```
 var table = new TableStorage("table", "UseDevelopmentStorage=true;");
 tasks.Add(new InitializeStorageTask(table));
-`
+```
 ***
 
 # Queue
