@@ -4,11 +4,6 @@ Task scheduling for Azure; use with worker roles for running background processi
 - Create a task that runs every X amount of time across any number of instances
 - [Example Project](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Worker)
 
-## NuGet
-[Add via NuGet](https://www.nuget.org/packages/King.Service)
-```
-PM> Install-Package King.Service
-```
 ## Sample Code
 ### [Initialization Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/InitTask.cs)
 ```
