@@ -1,4 +1,4 @@
-## Apache 2.0 License
+### Apache 2.0 License
 
 Copyright 2014 Jef King
 
