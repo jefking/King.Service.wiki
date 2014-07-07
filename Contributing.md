@@ -1,0 +1,1 @@
+Contributions are always welcome. If you have find any issues with A-Trak, please report them to the [Github Issues Tracker](https://github.com/jefking/A-Trak/issues?sort=created&direction=desc&state=open).
