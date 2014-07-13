@@ -9,7 +9,7 @@ An early usage for this was setting up a backup where we would back up the data 
 class MyTask : CoordinatedTask
 {
 	public MyTask()
-		: base("Storage Account for Coordination between Instances")
+		: base("Storage Account Connection String")
 	{
 	}
 	public override void Run()
