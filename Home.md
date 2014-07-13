@@ -1,44 +1,17 @@
-Task scheduling for Azure; use with worker roles for running background processing tasks.
+Task scheduling for Azure; use with worker roles for running background data processing tasks.
 - Create a task to initialize your environment
 - Create a task that runs every X amount of time per instance
+- Create a task that runs every X; and when work lessens backs off to Y
 - Create a task that runs every X amount of time across any number of instances
 - [Example Project](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Worker)
 
-## Sample Code
-### [Initialization Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/InitTask.cs)
+## NuGet
+[Add via NuGet](https://www.nuget.org/packages/King.Service)
 ```
-class MyTask : InitializeTask
-{
-	public virtual void Run()
-	{
-		//Initialize one time resource.
-	}
-}
+PM> Install-Package King.Service
 ```
-### [Repetitive Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Task.cs)
-```
-class MyTask : TaskManager
-{
-	public virtual void Run()
-	{
-		//Process background work here.
-	}
-}
-```
-### [Coordinated Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Coordinated.cs)
-```
-class MyTask : CoordinatedTask
-{
-	public MyTask()
-		: base("Storage Account for Coordination between Instances")
-	{
-	}
-	public virtual void Run()
-	{
-		//Process background work here.
-	}
-}
-```
+
+## Get Started
 ### [Initialize Tasks](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Factory.cs)
 ```
 class Factory : TaskFactory
@@ -49,29 +22,9 @@ class Factory : TaskFactory
         // Initialization Task(s)
         tasks.Add(new InitTask());
 
-        // Initialize Table; creates table if it doesn't already exist
-        var table = new TableStorage("table", "UseDevelopmentStorage=true;");
-        tasks.Add(new InitializeStorageTask(table));
-
-        // Initialize Queue; creates queue if it doesn't already exist
-        var queue = new Queue("queue", "UseDevelopmentStorage=true;");
-        tasks.Add(new InitializeStorageTask(queue));
-		
-        // Initialize Queue; creates queue if it doesn't already exist
-        var container = new Container("container", "UseDevelopmentStorage=true;");
-        tasks.Add(new InitializeStorageTask(container));
-
         //Task(s)
         tasks.Add(new Task());
 
-        //Cordinated Tasks between Instances
-        var task = new Coordinated();
-        // Add once to ensure that Table is created for Instances to communicate with
-        tasks.Add(task.InitializeTask());
-
-        // Add your coordinated task(s)
-        tasks.Add(task);
-            
         return tasks;
     }
 }
