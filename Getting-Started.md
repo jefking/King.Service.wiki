@@ -1,6 +1,6 @@
-
 ## Get Started
 ### [Initialize Tasks](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Factory.cs)
+Add all of your tasks into the Task Factory for the Role Task Manager to run.
 ```
 class Factory : TaskFactory
 {
@@ -18,6 +18,7 @@ class Factory : TaskFactory
 }
 ```
 ### [Worker Role](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/WorkerRole.cs)
+Role Task Manager needs to be run in your worker role.
 ```
 public class WorkerRole : RoleEntryPoint
 {
