@@ -30,16 +30,16 @@ class MyTask : IBackoffRuns
 		return true; //If work is done
 	}
 
-        public int MinimumPeriodInSeconds
-        {
-            get;
-            private set;
-        }
+	public int MinimumPeriodInSeconds
+	{
+		get;
+		private set;
+	}
 
         public int MaximumPeriodInSeconds
-        {
-            get;
-            private set;
-        }
+	{
+		get;
+		private set;
+	}
 }
 ```
