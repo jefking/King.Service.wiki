@@ -1,5 +1,7 @@
 ### Use Case
-The reason for the Dequeue classes is to simplify your implementation of dequeuing; providing you with standard error handling and message handling.
+Use the Dequeue classes to simplify your implementation of dequeuing; providing you with standard error handling and message handling.
+
+There are two actors for you to think about, the dequeue class which handles the actual dequeuing and deserialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
 
 ### Sample Code
 #### [Storage Dequeue](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/Data/StorageDequeue.cs)
