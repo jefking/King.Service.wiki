@@ -4,9 +4,9 @@ The reason for the Dequeue classes is to simplify your implementation of dequeui
 ### Sample Code
 #### [Storag Dequeue](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/Data/StorageDequeue.cs)
 ```
-    public class MyDequeuer : StorageDequeue<Model>
+    class MyDequeue : StorageDequeue<Model>
     {
-        public MyDequeuer(string connectionString)
+        public MyDequeue(string connectionString)
             : base("queue", connectionString, new MyProcessor())
         {
         }
