@@ -36,7 +36,7 @@ class MyTask : IBackoffRuns
 		private set;
 	}
 
-        public int MaximumPeriodInSeconds
+	public int MaximumPeriodInSeconds
 	{
 		get;
 		private set;
