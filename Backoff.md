@@ -19,3 +19,27 @@ class MyTask : BackoffTask
 	}
 }
 ```
+#### [Backoff Runner]()
+```
+class MyTask : IBackoffRuns
+{
+	public async Task<bool> Run()
+	{
+		//Process background work here.
+
+		return true; //If work is done
+	}
+
+        public int MinimumPeriodInSeconds
+        {
+            get;
+            private set;
+        }
+
+        public int MaximumPeriodInSeconds
+        {
+            get;
+            private set;
+        }
+}
+```
