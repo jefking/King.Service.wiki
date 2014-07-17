@@ -3,7 +3,7 @@ Use the Dequeue classes to simplify your implementation of dequeuing; providing 
 
 There are two actors for you to think about, the dequeue class which handles the actual dequeuing and deserialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
 
-### Sample Code
+### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Worker/Queue)
 #### [Storage Dequeue](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/Data/StorageDequeue.cs)
 ```
     class MyDequeue : StorageDequeue<Model>
