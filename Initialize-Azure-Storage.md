@@ -11,7 +11,7 @@ tasks.Add(new InitializeStorageTask(table));
 ### [Queue](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/Data/StorageQueue.cs)
 Initialize Queue; creates queue if it doesn't already exist
 ```
-var queue = new Queue("queue", "UseDevelopmentStorage=true;");
+var queue = new StorageQueue("queue", "UseDevelopmentStorage=true;");
 tasks.Add(new InitializeStorageTask(queue));
 ```
 ***
