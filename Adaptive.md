@@ -1,7 +1,7 @@
 ### Use Case
-The reason for exponential backoff on a task is so that you can build software that is as active as your needs are. The task will lessen frequency over time, if no work is being done; and then self scale when a new work load ramps up.
+The reason for having a task that determines frequency is so that you are able to keep pace with your workload, as well as saving money when processing is not needed.
 
-Currently the tasks will start at the minimum threshold specified and backoff to the maximum threshold; if work comes in the task will drop to the minimum threshold, and then as work lessens backoff as needed.
+Currently the tasks will start at the minimum threshold specified and get slower when there is no work to be done; however when work comes in the timing will become faster one step at a time.
 
 ### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Adaptive.cs)
 #### [Adaptive Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Service/AdaptiveTask.cs)
