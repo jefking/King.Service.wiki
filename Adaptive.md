@@ -4,7 +4,7 @@ The reason for exponential backoff on a task is so that you can build software t
 Currently the tasks will start at the minimum threshold specified and backoff to the maximum threshold; if work comes in the task will drop to the minimum threshold, and then as work lessens backoff as needed.
 
 ### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Adaptive.cs)
-#### [Backoff Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/AdapiveTask.cs)
+#### [Adaptive Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/AdapiveTask.cs)
 ```
 class MyTask : AdaptiveTask
 {
