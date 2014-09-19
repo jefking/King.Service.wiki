@@ -1,7 +1,7 @@
 ```
 public class MvcApplication : System.Web.HttpApplication
 {
-    private RoleTaskManager manager = new RoleTaskManager(new ImageTaskFactory("UseDevelopmentStorage=true;"));
+    private RoleTaskManager manager = new RoleTaskManager(new Factory());
 
     protected void Application_Start()
     {
