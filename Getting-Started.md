@@ -1,4 +1,3 @@
-## Get Started
 ### [Initialize Tasks](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Factory.cs)
 Add all of your tasks into the Task Factory for the Role Task Manager to run.
 ```
