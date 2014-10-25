@@ -9,6 +9,7 @@ There are several ways to dequeue your data, I have built serveral classes to he
 * [DequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueBatch.cs)
 * [StorageDequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
 * [StorageDequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
+
 Dequeue, and DequeueBatch are generic; they are meant to be easily extended so that you can dequeue from your queuing source. You can see an example of this in the StorageDequeue classes, which are polling Azure Storage Queues. I have also created an example for [ServiceBus](https://github.com/jefking/King.Service/blob/master/King.Service.ServiceBus/King.Service.WorkerRole/Queue/ServiceBusQueuePoller.cs).
 
 ### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Worker/Queue)
