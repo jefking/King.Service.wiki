@@ -1,4 +1,4 @@
-Task scheduling for Azure and Windows Servers
+### Task scheduling for Azure and Windows Servers
 - Create a task to initialize your environment
 - Plugs into Azure Worker Roles
 - Initialization: Azure Storage Queues, Tables, Containers
@@ -7,6 +7,8 @@ Task scheduling for Azure and Windows Servers
 - Create a task that runs every X; and when work lessens backs off to Y
 - Create a task that determines the needed rate via frequency of processing tasks
 - Create a task that occurs once when running on many machines
+- Dequeue messages and batches of messages for Azure Storage Queues
+- And much more! [View Wiki](https://github.com/jefking/King.Service/wiki)
 - [Example Project](https://github.com/jefking/King.Service/tree/master/Worker)
 
 ## [NuGet](https://www.nuget.org/packages/King.Service)
