@@ -1,7 +1,15 @@
 ### Use Case
 Use the Dequeue classes to simplify your implementation of dequeuing; providing you with standard error handling and message handling.
 
-There are two actors for you to think about, the dequeue class which handles the actual dequeuing and deserialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
+There are two actors for you to think about, the dequeue class which handles the actual dequeuing and de-serialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
+
+### Classes
+There are several ways to dequeue your data, I have built serveral classes to help you get started:
+* Dequeue<T>
+* DequeueBatch<T>
+* StorageDequeue<T>
+* StorageDequeueBatch<T>
+Dequeue, and DequeueBatch are generic; they are meant to be easily extended so that you can dequeue from your queuing source. You can see an example of this in the StorageDequeue classes, which are polling Azure Storage Queues. I have also created an example for [ServiceBus](https://github.com/jefking/King.Service/blob/master/King.Service.ServiceBus/King.Service.WorkerRole/Queue/ServiceBusQueuePoller.cs).
 
 ### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Worker/Queue)
 #### [Storage Dequeue](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/Data/StorageDequeue.cs)
