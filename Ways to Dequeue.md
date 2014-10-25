@@ -5,7 +5,7 @@ There are two actors for you to think about, the dequeue class which handles the
 
 ### Classes
 There are several ways to dequeue your data, I have built serveral classes to help you get started:
-* Dequeue<T>
+* Dequeue\<T\>
 * DequeueBatch<T>
 * StorageDequeue<T>
 * StorageDequeueBatch<T>
