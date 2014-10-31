@@ -21,7 +21,7 @@ class MyTask : AdaptiveTask
 ```
 #### [Adaptive Runs](https://github.com/jefking/King.Service/blob/master/King.Service/Interfaces.cs)
 ```
-class MyTask : IAdaptiveRuns
+class MyTask : IDynamicRuns
 {
 	public async Task<bool> Run()
 	{
