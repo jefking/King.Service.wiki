@@ -6,8 +6,8 @@ An early usage for this was setting up a backup where we would back up the data 
 ### Dependency
 The Coordination of this task happens in Table Storage, this is where the worker roles mark the status of tasks. When a task is about to do work, the table is checked; if it is free to do the work, then the the task is done; other servers will then not do the task for the current time period.
 
-### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Coordinated.cs)
-#### [Coordinated Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/CoordinatedTask.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Coordinated.cs)
+#### [Coordinated Task](https://github.com/jefking/King.Service/blob/master/King.Service/CoordinatedTask.cs)
 ```
 class MyTask : CoordinatedTask
 {
