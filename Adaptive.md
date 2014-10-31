@@ -19,3 +19,27 @@ class MyTask : AdaptiveTask
 	}
 }
 ```
+#### [Adaptive Runs](https://github.com/jefking/King.Service/blob/master/King.Service/Interfaces.cs)
+```
+class MyTask : IAdaptiveRuns
+{
+	public async Task<bool> Run()
+	{
+		//Process background work here.
+
+		return true; //If work is done
+	}
+
+	public int MinimumPeriodInSeconds
+	{
+		get;
+		private set;
+	}
+
+	public int MaximumPeriodInSeconds
+	{
+		get;
+		private set;
+	}
+}
+```
