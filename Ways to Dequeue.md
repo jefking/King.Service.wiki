@@ -12,8 +12,8 @@ There are several ways to dequeue your data, I have built serveral classes to he
 
 Dequeue, and DequeueBatch are generic; they are meant to be easily extended so that you can dequeue from your queuing source. You can see an example of this in the StorageDequeue classes, which are polling Azure Storage Queues. I have also created an example for [ServiceBus](https://github.com/jefking/King.Service/blob/master/King.Service.ServiceBus/King.Service.WorkerRole/Queue/ServiceBusQueuePoller.cs).
 
-### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/tree/master/Worker/Queue)
-#### [Storage Dequeue](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/Data/StorageDequeue.cs)
+### [Sample Code](https://github.com/jefking/King.Service/tree/master/Worker/Queue)
+#### [Storage Dequeue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
 ```
     class MyDequeue : StorageDequeue<Model>
     {
@@ -23,7 +23,7 @@ Dequeue, and DequeueBatch are generic; they are meant to be easily extended so t
         }
     }
 ```
-#### [IProcessor](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/Data/Interfaces.cs)
+#### [IProcessor](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Interfaces.cs)
 ```
     class MyProcessor : IProcessor<Model>
     {
