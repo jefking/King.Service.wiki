@@ -3,8 +3,8 @@ The reason for exponential backoff on a task is so that you can build processes 
 
 Currently the tasks will start at the minimum threshold specified and backoff to the maximum threshold; if work comes in the task will drop to the minimum threshold, and then as work lessens backoff as needed.
 
-### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Backoff.cs)
-#### [Backoff Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/BackoffTask.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Backoff.cs)
+#### [Backoff Task](https://github.com/jefking/King.Service/blob/master/King.Service/BackoffTask.cs)
 ```
 class MyTask : BackoffTask
 {
@@ -19,9 +19,9 @@ class MyTask : BackoffTask
 	}
 }
 ```
-#### [Backoff Runs](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Azure.BackgroundWorker/Interfaces.cs)
+#### [Backoff Runs](https://github.com/jefking/King.Service/blob/master/King.Service/Interfaces.cs)
 ```
-class MyTask : IBackoffRuns
+class MyTask : IDynamicRuns
 {
 	public async Task<bool> Run()
 	{
