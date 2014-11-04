@@ -9,13 +9,13 @@ See [Coordinated Task](https://github.com/jefking/King.Service/wiki/Coordinated)
 ### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Coordinated.cs)
 #### [Coordinated Task](https://github.com/jefking/King.Service/blob/master/King.Service/CoordinatedTask.cs)
 ```
-class MyTask : CoordinatedTask
+class MyTask : RunAtTask
 {
 	public MyTask()
 		: base("Storage Account Connection String")
 	{
 	}
-	public override void Run()
+	public override void Run(DateTime currentTime)
 	{
 		//Process background work here.
 	}
