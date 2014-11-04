@@ -6,8 +6,8 @@ You are able to specify the hour you want it to run at; or for more granularity 
 ### Dependency
 See [Coordinated Task](https://github.com/jefking/King.Service/wiki/Coordinated)
 
-### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Coordinated.cs)
-#### [Coordinated Task](https://github.com/jefking/King.Service/blob/master/King.Service/CoordinatedTask.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/OnceDaily.cs)
+#### [Run At](https://github.com/jefking/King.Service/blob/master/King.Service/RunAtTask.cs)
 ```
 class MyTask : RunAtTask
 {
