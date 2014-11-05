@@ -14,4 +14,11 @@ Vertical scale is a term used to describe adding bigger servers to get the work 
 #### Rule of Thumb
 If you can solve your data needs so that you are able to achieve linear scale rates then you are on the right track. That is to say that by scaling Vertically or Horizontally you are able to achieve increased throughput by a significant factor, without introducing bottlenecks (such as data storage). The only other piece to this is to determine what the maximum throughput your system can handle, or when would you start seeing bottlenecks? If you can determine that then you will know which direction to head in.
 
-### Examples
+### How to Scale King.Service (Examples)
+I typically will start any project with an Extra Small VM on Azure. And start determining the CPU/Memory/Network bottlenecks. The Extra Small's don't usually take me too far primarily due to memory, and network usage. Most of the King.Service projects I have seen end up using Small VM's; as they are handling primarily dequeue tasks and data analysis tasks less frequently.
+
+For the most part there is a lot of headroom left in the Small VM's when running between 2-8 in a production environment. However, if you are planning on running a significant number of images through Small might not be the place to start...
+
+I am happy when I know the throughput of my servers, and I am able to adjust the throughput by scaling the number of servers. On my current deployment I have been scaling the number of servers based on queue length, which has worked well.
+
+Most recently, I have had an audit log which has been filling a queue up and I have moved from dequeuing at a rate of one message every 45 seconds to a rate of 5 seconds. I thought that this throughput would be enough; as it turns out, it isn't. So instead of running on dequeue service on a server we are going to run several, which we can govern by configuration. That gives us the ability to say in development environments we want 1 audit log dequeuer, while in production we can have 5 audit log dequeuers; and by adding more servers it starts giving us substantial throughput. As it is an audit log we don't want to move to event based queues, as we want to control the speed of the data flow as it is low priority data.
