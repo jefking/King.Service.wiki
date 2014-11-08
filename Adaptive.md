@@ -3,8 +3,8 @@ The reason for having a task that determines frequency is so that you are able t
 
 Currently the tasks will start at the minimum threshold specified and get slower when there is no work to be done; however when work comes in the timing will become faster one step at a time.
 
-### [Sample Code](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/Worker/Adaptive.cs)
-#### [Adaptive Task](https://github.com/jefking/King.Azure.BackgroundWorker/blob/master/King.Service/AdaptiveTask.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Adaptive.cs)
+#### [Adaptive Task](https://github.com/jefking/King.Service/blob/master/King.Service/AdaptiveTask.cs)
 ```
 class MyTask : AdaptiveTask
 {
