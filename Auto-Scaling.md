@@ -17,3 +17,5 @@ public class DynamicScaler : AutoScaler<Configuration>
 }
 ```
 Configuration allows you to pass in the data that service needs in order to run, I like to pass connection strings this way; however you can omit it if you want to.
+
+Currently anything that extends [DynamicTask](https://github.com/jefking/King.Service/blob/master/King.Service/DynamicTask.cs) can be auto-scaled. Or if you implement the IScalable interface.
