@@ -7,3 +7,17 @@ It is easy to visualize this by thinking of it as a matrix; you can have dequeui
 
 ### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Scalable/DynamicScaler.cs)
 #### [AutoScaler](https://github.com/jefking/King.Service/blob/master/King.Service/AutoScaler.cs)
+```
+public class DynamicScaler : AutoScaler<Configuration>
+{
+    public DynamicScaler(Configuration config)
+        : base(config, 1)
+    {
+    }
+
+    public override IEnumerable<IScalable> ScaleUnit(Configuration data)
+    {
+        yield return new AdaptiveRunner(new ScalableTask());
+    }
+}
+```
