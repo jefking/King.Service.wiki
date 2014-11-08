@@ -22,3 +22,6 @@ For the most part there is a lot of headroom left in the Small VM's when running
 I am happy when I know the throughput of my servers, and I am able to adjust the throughput by scaling the number of servers. On my current deployment I have been scaling the number of servers based on queue length, which has worked well.
 
 Most recently, I have had an audit log which has been filling a queue up and I have moved from dequeuing at a rate of one message every 45 seconds to a rate of 5 seconds. I thought that this throughput would be enough; as it turns out, it isn't. So instead of running on dequeue service on a server we are going to run several, which we can govern by configuration. That gives us the ability to say in development environments we want 1 audit log dequeuer, while in production we can have 5 audit log dequeuers; and by adding more servers it starts giving us substantial throughput. As it is an audit log we don't want to move to event based queues, as we want to control the speed of the data flow as it is low priority data.
+
+### More
+Check out the [Auto Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaling) Feature!
