@@ -10,14 +10,10 @@ It is easy to visualize this by thinking of it as a matrix; you can have dequeui
 ```
 public class DynamicScaler : AutoScaler<Configuration>
 {
-    public DynamicScaler(Configuration config)
-        : base(config, 1)
-    {
-    }
-
     public override IEnumerable<IScalable> ScaleUnit(Configuration data)
     {
-        yield return new AdaptiveRunner(new ScalableTask());
+        yield return new AdaptiveRunner(new ScalableTask(data));
     }
 }
 ```
+Configuration allows you to pass in the data that service needs in order to run, I like to pass connection strings this way; however you can omit it if you want to.
