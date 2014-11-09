@@ -44,4 +44,7 @@ class MyTask : IDynamicRuns
 }
 ```
 
+### Frequency
+![Backoff Task Frequency Sample](https://raw.githubusercontent.com/jefking/King.Service/master/Diagrams/Backoff.png)
+
 You can now [Auto-Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaling) your backoff tasks!
