@@ -1,5 +1,5 @@
 ### Use Case
-You have a workload that is spikey, and want to ensure that you can maximize throughput during heavy workloads. In my years of server side work, I have learned that it is isn't usually easy to maximize a servers resources. On Azure I find that the auto-scale feature (by processor usage) isn't that useful, as my servers aren't typically CPU bound; secondly, I never use the scale by queue length feature, as my servers are working off a plethora of queues.
+You have a workload that is spikey, and want to ensure that you can maximize throughput during heavy workloads. In my years of server side work, I have learned that it is isn't usually easy to maximize a servers resources. On Azure I find that the auto-scale feature (by processor usage) isn't that useful, as the servers aren't typically CPU bound; secondly, I never use the scale by queue length feature, as the servers are working off a plethora of queues.
 
 It makes perfect sense then to do micro-scaling based on needed throughput within a server. Dequeue at a rate between 5s and 30s; and scale the dequeuer to 1-10 instances. This would mean that if there is no work, your task would be checking the queue every 30s. However, when under load your server would be processing messages at a rate of 2 per second.
 
