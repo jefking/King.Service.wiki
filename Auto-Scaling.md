@@ -1,7 +1,7 @@
 ### Use Case
 You have a workload that is spikey, and want to ensure that you can maximize throughput during heavy workloads. In my years of server side work, I have learned that it is isn't usually easy to maximize a servers resources. On Azure I find that the auto-scale feature (by processor usage) isn't that useful, as the servers aren't typically CPU bound; secondly, I never use the scale by queue length feature, as the servers are working off a plethora of queues.
 
-It makes perfect sense then to do micro-scaling based on needed throughput within a server. Dequeue at a rate between 5s and 30s; and scale the dequeuer to 1-10 instances. This would mean that if there is no work, your task would be checking the queue every 30s. However, when under load your server would be processing messages at a rate of 2 per second. It is easy to visualize this by thinking of it as a matrix; a time frame per dequeuer, and a number of dequeuers working off the same queue.
+It makes perfect sense then to do micro-scaling based on needed throughput within a server. Dequeue at a rate between 10s and 60s; and scale the dequeuer to 1-10 instances. This would mean that if there is no work, your task would be checking the queue every 60s. However, when under load your server would be processing messages at a rate of 1 per second. It is easy to visualize this by thinking of it as a matrix; a time frame per dequeuer, and a number of dequeuers working off the same queue.
 
 ### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Scalable/DynamicScaler.cs)
 #### [AutoScaler](https://github.com/jefking/King.Service/blob/master/King.Service/AutoScaler.cs)
