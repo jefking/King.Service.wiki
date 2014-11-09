@@ -3,7 +3,7 @@ Once you are ready to scale-out it is much more simple having all your tasks bun
 ```
 public class MvcApplication : System.Web.HttpApplication
 {
-    private RoleTaskManager manager = new RoleTaskManager(new Factory());
+    private IRoleTaskManager<object> manager = new RoleTaskManager<object>(new Factory());
 
     protected void Application_Start()
     {
