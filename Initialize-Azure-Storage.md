@@ -22,3 +22,5 @@ Initialize Queue; creates queue if it doesn't already exist
 var container = new Container("container", "UseDevelopmentStorage=true;");
 tasks.Add(new InitializeStorageTask(container));
 ```
+
+These tasks leverage [King.Azure](https://github.com/jefking/King.Azure).
