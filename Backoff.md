@@ -43,3 +43,5 @@ class MyTask : IDynamicRuns
 	}
 }
 ```
+
+You can now [Auto-Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaling) your backoff tasks!
