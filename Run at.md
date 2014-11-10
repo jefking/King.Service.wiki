@@ -1,7 +1,5 @@
 ### Use Case
-The reason for the Coordinated Task class is so that you can have a task that runs at a specified time daily on one machine.
-
-You are able to specify the hour you want it to run at; or for more granularity you can run it on a specific minute.
+The reason for the run at task is so that you can run a task at a specified time daily on one machine. You can specify the hour or minute (of the hour) you want it to run at.
 
 ### Dependency
 See [Coordinated Task](https://github.com/jefking/King.Service/wiki/Coordinated)
