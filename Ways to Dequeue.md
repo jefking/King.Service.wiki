@@ -15,23 +15,22 @@ Dequeue, and DequeueBatch are generic; they are meant to be easily extended so t
 ### [Sample Code](https://github.com/jefking/King.Service/tree/master/Worker/Queue)
 #### [Storage Dequeue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
 ```
-    class MyDequeue : StorageDequeue<Model>
+class MyDequeue : StorageDequeue<Model>
+{
+    public MyDequeue(string connectionString)
+        : base("queue", connectionString, new MyProcessor())
     {
-        public MyDequeue(string connectionString)
-            : base("queue", connectionString, new MyProcessor())
-        {
-        }
     }
+}
 ```
 #### [IProcessor](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Interfaces.cs)
 ```
-    class MyProcessor : IProcessor<Model>
+class MyProcessor : IProcessor<Model>
+{
+    public Task<bool> Process(Model data)
     {
-        public Task<bool> Process(Model data)
-        {
-            // Process/store model here
-
-            return Task.FromResult<bool>(true);
-        }
+        // Process/store model here
+        return Task.FromResult<bool>(true);
     }
+}
 ```
