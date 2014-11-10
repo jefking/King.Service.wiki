@@ -5,14 +5,11 @@ class Factory : TaskFactory
 {
     public override IEnumerable<IRunnable> Tasks(object passthrough)
     {
-        var tasks = new List<IRunnable>();
         // Initialization Task(s)
-        tasks.Add(new InitTask());
+        yield return new InitTask();
 
         //Task(s)
-        tasks.Add(new Task());
-
-        return tasks;
+        yield return new Task();
     }
 }
 ```
