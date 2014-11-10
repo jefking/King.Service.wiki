@@ -12,3 +12,5 @@ class MyTask : InitializeTask
 	}
 }
 ```
+
+Check out the [Azure Storage](https://github.com/jefking/King.Service/wiki/Initialize-Azure-Storage) initialize tasks!
