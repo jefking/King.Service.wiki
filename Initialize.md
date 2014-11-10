@@ -1,5 +1,5 @@
 ### Use Case
-If you need to initialize a piece of your environment with some code that runs once during the start-up of an instance.
+The initialize task will run once; this is perfect for setting up your compute environment, like creating a queue to ensure that it is available.
 
 ### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/InitTask.cs)
 #### [Initialization Task](https://github.com/jefking/King.Service/blob/master/King.Service/InitializeTask.cs)
