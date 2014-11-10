@@ -6,7 +6,6 @@ Initialize table; creates table if it doesn't already exist
 var table = new TableStorage("table", "UseDevelopmentStorage=true");
 new InitializeStorageTask(table);
 ```
-***
 
 ### [Queue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageQueue.cs)
 Initialize queue; creates queue if it doesn't already exist
@@ -14,7 +13,6 @@ Initialize queue; creates queue if it doesn't already exist
 var queue = new StorageQueue("queue", "UseDevelopmentStorage=true");
 new InitializeStorageTask(queue);
 ```
-***
 
 ### [Container](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Container.cs)
 Initialize container; creates container if it doesn't already exist
