@@ -4,7 +4,7 @@ One of the best pieces of this framework is to enable you to isolate the creatio
 Initialize Table; creates table if it doesn't already exist
 ```
 var table = new TableStorage("table", "UseDevelopmentStorage=true;");
-tasks.Add(new InitializeStorageTask(table));
+new InitializeStorageTask(table);
 ```
 ***
 
@@ -12,7 +12,7 @@ tasks.Add(new InitializeStorageTask(table));
 Initialize Queue; creates queue if it doesn't already exist
 ```
 var queue = new StorageQueue("queue", "UseDevelopmentStorage=true;");
-tasks.Add(new InitializeStorageTask(queue));
+new InitializeStorageTask(queue);
 ```
 ***
 
@@ -20,7 +20,7 @@ tasks.Add(new InitializeStorageTask(queue));
 Initialize Queue; creates queue if it doesn't already exist
 ```
 var container = new Container("container", "UseDevelopmentStorage=true;");
-tasks.Add(new InitializeStorageTask(container));
+new InitializeStorageTask(container);
 ```
 
 These tasks leverage [King.Azure](https://github.com/jefking/King.Azure).
