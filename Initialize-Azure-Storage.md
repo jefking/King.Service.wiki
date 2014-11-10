@@ -17,7 +17,7 @@ new InitializeStorageTask(queue);
 ***
 
 ### [Container](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Container.cs)
-Initialize container; creates queue if it doesn't already exist
+Initialize container; creates container if it doesn't already exist
 ```
 var container = new Container("container", "UseDevelopmentStorage=true");
 new InitializeStorageTask(container);
