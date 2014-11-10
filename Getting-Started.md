@@ -40,4 +40,4 @@ public class WorkerRole : RoleEntryPoint
     }
 }
 ```
-* not ready to run a Worker Role? Run your services as part of your [Web Site](https://github.com/jefking/King.Service/wiki/Global.asax).
+* not ready to run a Worker Role? Run your services as part of your [Web Site](https://github.com/jefking/King.Service/wiki/Global.asax) via your Global.asax.
