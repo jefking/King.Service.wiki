@@ -3,7 +3,7 @@ One of the best pieces of this framework is to enable you to isolate the creatio
 ### [Table Storage](https://github.com/jefking/King.Service/blob/master/King.Service/Data/TableStorage.cs)
 Initialize table; creates table if it doesn't already exist
 ```
-var table = new TableStorage("table", "UseDevelopmentStorage=true;");
+var table = new TableStorage("table", "UseDevelopmentStorage=true");
 new InitializeStorageTask(table);
 ```
 ***
@@ -11,7 +11,7 @@ new InitializeStorageTask(table);
 ### [Queue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageQueue.cs)
 Initialize queue; creates queue if it doesn't already exist
 ```
-var queue = new StorageQueue("queue", "UseDevelopmentStorage=true;");
+var queue = new StorageQueue("queue", "UseDevelopmentStorage=true");
 new InitializeStorageTask(queue);
 ```
 ***
@@ -19,7 +19,7 @@ new InitializeStorageTask(queue);
 ### [Container](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Container.cs)
 Initialize container; creates queue if it doesn't already exist
 ```
-var container = new Container("container", "UseDevelopmentStorage=true;");
+var container = new Container("container", "UseDevelopmentStorage=true");
 new InitializeStorageTask(container);
 ```
 
