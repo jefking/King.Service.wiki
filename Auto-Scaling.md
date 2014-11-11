@@ -4,7 +4,7 @@ You have a workload that is spikey, and want to ensure that you can maximize thr
 It makes perfect sense then to do micro-scaling based on needed throughput within a server. Dequeue at a rate of 10-60s; and maintain 1-10 instances. When there is no work your task would be checking the queue every 60s. When under load your server would be processing messages at a rate of 1 per second.
 
 ### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Scalable/DynamicScaler.cs)
-#### [AutoScaler](https://github.com/jefking/King.Service/blob/master/King.Service/AutoScaler.cs)
+#### [Auto Scaler](https://github.com/jefking/King.Service/blob/master/King.Service/AutoScaler.cs)
 ```
 public class DynamicScaler : AutoScaler<Configuration>
 {
