@@ -11,7 +11,9 @@
 + Once across all servers
 + Runs at a specified time (resolution to the hour, or the minute) on one machine daily
 + Dequeue messages or batches of messages for Azure Storage Queues
-+ [Example Project](https://github.com/jefking/King.Service/tree/master/Worker)
++ [Cloud Service](https://github.com/jefking/King.Service/tree/master/Worker)
++ [Service Bus](https://github.com/jefking/King.Service/tree/master/King.Service.ServiceBus)
++ [WebJob](https://github.com/jefking/King.Service/tree/master/King.Service.WebJob)
 
 ### [NuGet](https://www.nuget.org/packages/King.Service)
 ```
