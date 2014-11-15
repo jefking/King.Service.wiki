@@ -1,10 +1,10 @@
 ### Use Case
-Use the Dequeue classes to simplify your implementation of dequeuing; providing you with standard error handling and message handling.
+Use the Dequeue classes to simplify your implementation of dequeuing; providing you with standard error and message handling.
 
 There are two actors for you to think about, the dequeue class which handles the actual dequeuing and de-serialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
 
 ### Classes
-There are several ways to dequeue your data, I have built serveral classes to help you get started:
+There are several ways to dequeue your data:
 * [Dequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Dequeue.cs)
 * [DequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueBatch.cs)
 * [StorageDequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
