@@ -45,7 +45,10 @@ class MyTask : IDynamicRuns
 ### Frequency
 
 ### Frequency Samples
+**Exponential**
 ![Backoff Task Exponential](https://raw.githubusercontent.com/jefking/King.Service/master/Diagrams/BackoffExponential.png)
+
+**Linear**
 ![Backoff Task Linear](https://raw.githubusercontent.com/jefking/King.Service/master/Diagrams/BackoffLinear.png)
 
 You can now [Auto-Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaling) your backoff tasks!
