@@ -42,7 +42,8 @@ class MyTask : IDynamicRuns
 }
 ```
 
-### Frequency
-![Adaptive Task Frequency Sample](https://raw.githubusercontent.com/jefking/King.Service/master/Diagrams/Adaptive.png)
+### Frequency Samples
+![Adaptive Task Exponential](https://raw.githubusercontent.com/jefking/King.Service/master/Diagrams/AdaptiveExponential.png)
+![Adaptive Task Linear](https://raw.githubusercontent.com/jefking/King.Service/master/Diagrams/AdaptiveLinear.png)
 
 You can now [Auto-Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaling) your adaptive tasks!
