@@ -6,15 +6,11 @@ It makes perfect sense then to do micro-scaling based on needed throughput withi
 ### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Scalable/DynamicScaler.cs)
 #### [Auto Scaler](https://github.com/jefking/King.Service/blob/master/King.Service/AutoScaler.cs)
 ```
-public class DynamicScaler : QueueAutoScaler<Configuration>
+public class DynamicScaler : AutoScaler<Configuration>
 {
-    public ScalableQueue()
-        : base(new StorageQueue("name", "connection"))
-    {
-    }
     public override IEnumerable<IScalable> ScaleUnit(Configuration data)
     {
-        yield return new BackoffRunner(new CompanyDequeuer(new StorageQueue("name", "connection")));
+        yield return new AdaptiveRunner(new ScalableTask(data));
     }
 }
 ```
