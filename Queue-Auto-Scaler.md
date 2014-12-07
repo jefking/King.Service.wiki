@@ -6,7 +6,7 @@ This is also really beneficial when you have multiple environments, where CI and
 ### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Scalable/ScalableQueue.cs)
 #### [Queue Auto Scaler](https://github.com/jefking/King.Service/blob/master/King.Service/QueueAutoScaler.cs)
 ```
-public class QueueScaler : QueueAutoScaler<Configuration>
+public class ScalableQueue : QueueAutoScaler<Configuration>
 {
     public ScalableQueue()
         : base(new StorageQueue("name", "connection"))
