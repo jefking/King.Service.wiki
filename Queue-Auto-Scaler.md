@@ -14,7 +14,8 @@ public class DynamicScaler : QueueAutoScaler<Configuration>
     }
     public override IEnumerable<IScalable> ScaleUnit(Configuration data)
     {
-        yield return new BackoffRunner(new CompanyDequeuer(new StorageQueue("name", "connection")));
+        var queue = new StorageQueue("name", "connection");
+        yield return new BackoffRunner(new CompanyDequeuer(queue));
     }
 }
 ```
