@@ -19,3 +19,5 @@ public class QueueScaler : QueueAutoScaler<Configuration>
     }
 }
 ```
+
+For more information about the auto scaling capabilities: [view here](https://github.com/jefking/King.Service/wiki/Auto-Scaler).
