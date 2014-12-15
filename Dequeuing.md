@@ -7,8 +7,10 @@ There are two actors for you to think about, the dequeue class which handles the
 There are several ways to dequeue your data:
 * [Dequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Dequeue.cs)
 * [DequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueBatch.cs)
+* [DequeueBatchDynamic\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueBatchDynamic.cs)
 * [StorageDequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
 * [StorageDequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
+* [StorageDequeueBatchDynamic\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
 
 Dequeue, and DequeueBatch are generic; they are meant to be easily extended so that you can dequeue from your queuing source. You can see an example of this in the StorageDequeue classes, which are polling Azure Storage Queues. I have also created dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
 
