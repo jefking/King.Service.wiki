@@ -51,8 +51,8 @@ class MyDequeue : StorageDequeueBatchDynamic<Model>
     }
 }
 ```
-### Storage Dequeue Factory
-#### Setup
+### [Storage Dequeue Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageQueueAutoScaler.cs)
+#### [Setup](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Model/QueueSetup.cs)
 ```
 public class Setup : QueueSetup<Model>
 {
@@ -62,7 +62,7 @@ public class Setup : QueueSetup<Model>
     }
 }
 ```
-#### Factory
+#### [Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueFactory.cs)
 ```
 public class Factory : ITaskFactory<Configuration>
 {
