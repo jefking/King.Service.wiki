@@ -41,7 +41,7 @@ class MyDequeue : StorageDequeueBatch<Model>
     }
 }
 ```
-#### [Storage Dequeue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
+#### [Storage Dequeue Dynamic Batch Size](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
 ```
 class MyDequeue : StorageDequeueBatchDynamic<Model>
 {
