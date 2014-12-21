@@ -27,14 +27,23 @@ class MyDequeue : StorageDequeue<Model>
     }
 }
 ```
-#### [IProcessor](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Interfaces.cs)
+#### [Storage Dequeue Batch](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
 ```
-class MyProcessor : IProcessor<Model>
+class MyDequeue : StorageDequeueBatch<Model>
 {
-    public Task<bool> Process(Model data)
+    public MyDequeue(string connectionString)
+        : base("queue", connectionString, new MyProcessor(), 10)
     {
-        // Process/store model here
-        return Task.FromResult<bool>(true);
+    }
+}
+```
+#### [Storage Dequeue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
+```
+class MyDequeue : StorageDequeueBatchDynamic<Model>
+{
+    public MyDequeue(string connectionString)
+        : base("queue", connectionString, new MyProcessor())
+    {
     }
 }
 ```
