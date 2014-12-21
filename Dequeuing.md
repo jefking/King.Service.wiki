@@ -3,7 +3,9 @@ Use the Dequeue classes to simplify your implementation of dequeuing; providing 
 
 There are two actors for you to think about, the dequeue class which handles the actual dequeuing and de-serialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
 
-There are several ways to achieve dequeuing; but I would suggest looking at the Storage Dequeue Factory. This creates the queue, and then maintains dynamic frequency, batch sizing and number of threads polling. It is slightly more work to setup but the benefits are huge.
+There are several ways to achieve dequeuing; but I would suggest looking at the Storage Dequeue Factory. This creates the queue, and then maintains dynamic frequency, batch sizing and number of threads polling. It is slightly more work 
+
+to setup but the benefits are huge.
 
 ### Classes
 There are several ways to dequeue your data:
@@ -14,7 +16,9 @@ There are several ways to dequeue your data:
 * [StorageDequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
 * [StorageDequeueBatchDynamic\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
 
-Dequeue and DequeueBatch/DequeueBatchDynamic are generic; they are meant to be easily extended so that you can dequeue from any queuing source. You can see an example of this in the StorageDequeue classes, which are polling Azure Storage Queues. I have also created dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
+Dequeue and DequeueBatch/DequeueBatchDynamic are generic; they are meant to be easily extended so that you can dequeue from any queuing source. You can see an example of this in the StorageDequeue classes, which are polling Azure 
+
+Storage Queues. I have also created dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
 
 ### [Sample Code](https://github.com/jefking/King.Service/tree/master/Worker/Queue)
 #### [Storage Dequeue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
@@ -44,6 +48,38 @@ class MyDequeue : StorageDequeueBatchDynamic<Model>
     public MyDequeue(string connectionString)
         : base("queue", connectionString, new MyProcessor())
     {
+    }
+}
+```
+### Storage Dequeue Factory
+#### Setup
+```
+public class Setup : QueueSetup<Model>
+{
+    public override IProcessor<Model> Get()
+    {
+        return new MyProcessor();
+    }
+}
+```
+#### Factory
+```
+public class Factory : ITaskFactory<Configuration>
+{
+    public IEnumerable<IRunnable> Tasks(Configuration config)
+    {
+        var f = new StorageDequeueFactory<Model>();
+        var setup = new Setup()
+        {
+            ConnectionString = config.ConnectionString,
+            Name = config.Name,
+            Priority = QueuePriority.Medium,
+        };
+            
+        foreach (var t in f.Tasks(setup))
+        {
+            yield return t;
+        }
     }
 }
 ```
