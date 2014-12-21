@@ -3,7 +3,7 @@ Use the Dequeue classes to simplify your implementation of dequeuing; providing 
 
 There are two actors for you to think about, the dequeue class which handles the actual dequeuing and de-serialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
 
-While you have the choice to use any one of three Dequeue options; Dequeue which polls for a single message, and Dequeue Batch which polls for a specified number of messages; I would highly recommend using Dequeue Batch Dynamic, which determines the maximum batch size that it can process based on processing times.
+There are several ways to achieve dequeuing; but I would suggest looking at the Storage Dequeue Factory. This creates the queue, and then maintains dynamic frequency, batch sizing and number of threads polling. It is slightly more work to setup but the benefits are huge.
 
 ### Classes
 There are several ways to dequeue your data:
