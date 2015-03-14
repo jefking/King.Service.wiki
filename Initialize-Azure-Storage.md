@@ -21,7 +21,7 @@ var container = new Container("container", "UseDevelopmentStorage=true");
 new InitializeStorageTask(container);
 ```
 
-### [File Share](https://github.com/jefking/King.Service/tree/master/King.Service/Data/Container.cs)
+### File Share
 Initialize share; creates file share if it doesn't already exist
 ```
 var share = new FileShare("share", "UseDevelopmentStorage=true");
