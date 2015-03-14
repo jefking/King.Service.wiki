@@ -22,10 +22,10 @@ new InitializeStorageTask(container);
 ```
 
 ### [File Share](https://github.com/jefking/King.Service/tree/master/King.Service/Data/Container.cs)
-Initialize container; creates container if it doesn't already exist
+Initialize share; creates file share if it doesn't already exist
 ```
-var container = new Container("container", "UseDevelopmentStorage=true");
-new InitializeStorageTask(container);
+var share = new FileShare("share", "UseDevelopmentStorage=true");
+new InitializeStorageTask(share);
 ```
 
 These tasks leverage [King.Azure](https://github.com/jefking/King.Azure).
