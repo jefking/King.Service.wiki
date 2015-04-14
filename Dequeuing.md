@@ -10,8 +10,8 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 | | Low | Medium | High | Definition |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Min/Max threads | 1/2 | 2/5 | 2/10 | Thread count |
-| Min/Max time (s) | 15/180 | 7/90 | 1/15 | Timing to poll queue count |
 | Messages in queue | 1000 | 100 | 10 | When threshold is reached +/- threads |
+| Min/Max time (s) | 15/180 | 7/90 | 1/15 | Timing to poll queue |
 | Check scale every (m) | 4 | 2 | 1 | Check to scale at this frequency |
 | Back-off strategy | Linear | Exponential | Linear | The timing strategy for +/- frequency |
 | Batch size | Dynamic | Dynamic | Dynamic | Number of items to dequeue is based on duration of process |
