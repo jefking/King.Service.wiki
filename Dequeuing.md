@@ -3,9 +3,17 @@ Use the Dequeue classes to simplify your implementation of dequeuing; providing 
 
 There are two actors for you to think about, the dequeue class which handles the actual dequeuing and de-serialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
 
-There are several ways to achieve dequeuing; but I would suggest looking at the Storage Dequeue Factory. This creates the queue, and then maintains dynamic frequency, batch sizing and number of threads polling. It is slightly more work 
+There are several ways to achieve dequeuing; but I would suggest looking at the Storage Dequeue Factory. This creates the queue, and then maintains dynamic frequency, batch sizing and number of threads polling. It is slightly more work to setup but the benefits are huge.
 
-to setup but the benefits are huge.
+By using the factory, you are able to specify dynamic characteristics of the dequeuing; see the table below to understand the aspects of each priority.
+
+| | Low | Medium | High |
+| ----------- | ----------- | ----------- | ----------- |
+| Minimum/Maximum scale | 1/2 | 2/5 | 2/10 |
+| Minimum/Maximum frequency (s) | 15/180 | 7/90 | 1/15 |
+| Messages per scale unit | 1000 | 100 | 10 |
+| Check scale every (m) | 4 | 2 | 1 |
+| Back-off strategy | Linear | Exponential | Linear |
 
 ### Classes
 There are several ways to dequeue your data:
@@ -52,17 +60,6 @@ class MyDequeue : StorageDequeueBatchDynamic<Model>
 }
 ```
 ### [Storage Dequeue Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageQueueAutoScaler.cs)
-
-By using the factory, you are able to specify dynamic characteristics of the dequeuing; see the table below to understand the aspects of each priority.
-
-| | Low | Medium | High |
-| ----------- | ----------- | ----------- | ----------- |
-| Minimum/Maximum scale | 1/2 | 2/5 | 2/10 |
-| Minimum/Maximum frequency (s) | 15/180 | 7/90 | 1/15 |
-| Messages per scale unit | 1000 | 100 | 10 |
-| Check scale every (m) | 4 | 2 | 1 |
-| Back-off strategy | Linear | Exponential | Linear |
-
 #### [Setup](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Model/QueueSetup.cs)
 ```
 public class Setup : QueueSetup<Model>
