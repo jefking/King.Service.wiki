@@ -55,6 +55,7 @@ class MyDequeue : StorageDequeueBatchDynamic<Model>
 
 ##### Priorities
 | | Low | Medium | High |
+| ----------- | ----------- | ----------- | ----------- |
 | Messages in Queue | 1000 | 100 | 10 |
 
 
