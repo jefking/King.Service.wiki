@@ -8,7 +8,7 @@ There are several ways to achieve dequeuing; but I would suggest looking at the 
 By using the factory, you are able to specify dynamic characteristics of the dequeuing; see the table below to understand the aspects of each priority.
 
 | | Low | Medium | High | Definition |
-| ----------- | ----------- | ----------- | ----------- | |
+| ----------- | ----------- | ----------- | ----------- |  |
 | Min/Max threads | 1/2 | 2/5 | 2/10 | Number of threads that will work on dequeuing |
 | Min/Max time (s) | 15/180 | 7/90 | 1/15 | Timing to poll queue |
 | Messages in queue | 1000 | 100 | 10 | When threshold is reached add more threads |
