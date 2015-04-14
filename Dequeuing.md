@@ -56,8 +56,10 @@ class MyDequeue : StorageDequeueBatchDynamic<Model>
 ##### Priorities
 | | Low | Medium | High |
 | ----------- | ----------- | ----------- | ----------- |
+| Minimum/Maximum scale | 1/2 | 2/5 | 2/10 |
+| Minimum/Maximum frequency (s) | 15/180 | 7/90 | 1/15 |
 | Messages per scale unit | 1000 | 100 | 10 |
-| Check scale every (minutes) | 4 | 2 | 1 |
+| Check scale every (m) | 4 | 2 | 1 |
 | Back-off strategy | Linear | Exponential | Linear |
 
 #### [Setup](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Model/QueueSetup.cs)
