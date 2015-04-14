@@ -53,7 +53,8 @@ class MyDequeue : StorageDequeueBatchDynamic<Model>
 ```
 ### [Storage Dequeue Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageQueueAutoScaler.cs)
 
-##### Priorities
+By using the factory, you are able to specify dynamic characteristics of the dequeuing; see the table below to understand the aspects of each priority.
+
 | | Low | Medium | High |
 | ----------- | ----------- | ----------- | ----------- |
 | Minimum/Maximum scale | 1/2 | 2/5 | 2/10 |
