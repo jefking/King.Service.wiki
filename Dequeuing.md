@@ -54,8 +54,8 @@ class MyDequeue : StorageDequeueBatchDynamic<Model>
 ### [Storage Dequeue Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageQueueAutoScaler.cs)
 
 ##### Priorities
-| |Low|Medium|High|
-|Messages in Queue|1000|100|10|
+| | Low | Medium | High |
+| Messages in Queue | 1000 | 100 | 10 |
 
 
 #### [Setup](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Model/QueueSetup.cs)
