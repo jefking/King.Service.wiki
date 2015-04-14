@@ -14,6 +14,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 | Messages per scale unit | 1000 | 100 | 10 |
 | Check scale every (m) | 4 | 2 | 1 |
 | Back-off strategy | Linear | Exponential | Linear |
+| Batch size | Dynamic | Dynamic | Dynamic |
 
 ### Classes
 There are several ways to dequeue your data:
