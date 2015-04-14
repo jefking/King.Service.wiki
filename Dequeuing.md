@@ -9,7 +9,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 
 | | Low | Medium | High | Definition |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Min/Max threads | 1/2 | 2/5 | 2/10 | Number of threads to process |
+| Min/Max threads | 1/2 | 2/5 | 2/10 | Thread count |
 | Min/Max time (s) | 15/180 | 7/90 | 1/15 | Timing to poll queue count |
 | Messages in queue | 1000 | 100 | 10 | When threshold is reached +/- threads |
 | Check scale every (m) | 4 | 2 | 1 | Check to scale at this frequency |
