@@ -14,7 +14,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 | Messages in queue | 1000 | 100 | 10 | When threshold is reached add more threads |
 | Check scale every (m) | 4 | 2 | 1 | Check to scale at this frequency |
 | Back-off strategy | Linear | Exponential | Linear | The timing strategy for increasing and decreasing frequency |
-| Batch size | Dynamic | Dynamic | Dynamic | Number of items to dequeue is based on duration of processing |
+| Batch size | Dynamic | Dynamic | Dynamic | Number of items to dequeue is based on duration of process |
 
 ### Classes
 There are several ways to dequeue your data:
