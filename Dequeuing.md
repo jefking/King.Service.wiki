@@ -21,6 +21,7 @@ There are several ways to dequeue your data:
 * [Dequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Dequeue.cs)
 * [DequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueBatch.cs)
 * [DequeueBatchDynamic\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueBatchDynamic.cs)
+* [DequeueFactory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueFactory.cs)
 * [StorageDequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
 * [StorageDequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
 * [StorageDequeueBatchDynamic\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
