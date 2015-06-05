@@ -9,7 +9,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 
 | | Low | Medium | High | Definition |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Throughput | 0.2/9mps | 1.4/114mps | 8.5/3200mps | Throughput rate (messages per second) |
+| Throughput | 0.2/9mps | 1.4/114mps | 8.5/1568mps | Throughput rate (messages per second) |
 | Min/Max threads | 1/2 | 2/5 | 2/10 | Thread count |
 | Messages in queue | 1000 | 100 | 10 | When threshold is reached +/- threads |
 | Min/Max time (s) | 15/180 | 7/90 | 1/15 | Timing to poll queue |
