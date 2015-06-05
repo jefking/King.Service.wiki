@@ -10,7 +10,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 | | Low | Medium | High | Definition |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Throughput | 0.2-9 mps | 1.4-114 mps | 8.5-1568mps | Throughput rate (messages per second) |
-| Cost | $0.01-0.02 | $0.01-0.09 | $0.02-0.89 | Approximate cost per month (per server) |
+| Cost | $0.01-$0.02 | $0.01-$0.09 | $0.02-$0.89 | Approximate cost per month (per server) |
 
 ### Classes
 There are several ways to dequeue your data:
