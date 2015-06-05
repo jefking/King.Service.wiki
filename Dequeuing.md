@@ -8,16 +8,6 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 | Throughput | 0.2-9 mps | 1.4-114 mps | 8.5-1568mps | Throughput rate (messages per second) |
 | Cost | $0.01-$0.02 | $0.01-$0.09 | $0.02-$0.89 | Approximate cost per month (per server) |
 
-### Classes
-There are several ways to dequeue your data:
-* [Dequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Dequeue.cs)
-* [DequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueBatch.cs)
-* [DequeueBatchDynamic\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueBatchDynamic.cs)
-* [DequeueFactory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueFactory.cs)
-* [StorageDequeue\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
-* [StorageDequeueBatch\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
-* [StorageDequeueBatchDynamic\<T\>](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
-
 Dequeue and DequeueBatch/DequeueBatchDynamic are generic; they are meant to be easily extended so that you can dequeue from any queuing source. You can see an example of this in the StorageDequeue classes, which are polling Azure Storage Queues. I have also created dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
 
 ### [Sample Code](https://github.com/jefking/King.Service/tree/master/Worker/Queue)
