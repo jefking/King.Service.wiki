@@ -32,29 +32,17 @@ Storage Queues. I have also created dequeuing for Service Bus check out: [King.S
 
 ### [Sample Code](https://github.com/jefking/King.Service/tree/master/Worker/Queue)
 
-### [Storage Dequeue Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageQueueAutoScaler.cs)
-#### [Setup](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Model/QueueSetup.cs)
-```
-public class Setup : QueueSetup<Model>
-{
-    public override IProcessor<Model> Get()
-    {
-        return new MyProcessor();
-    }
-}
-```
-#### [Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueFactory.cs)
+### [Dequeue Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueFactory.cs)
 ```
 public class Factory : ITaskFactory<Configuration>
 {
     public IEnumerable<IRunnable> Tasks(Configuration config)
     {
-        var f = new StorageDequeueFactory<Model>();
+        var f = new StorageDequeueFactory(config.ConnectionString);
         var setup = new Setup()
         {
-            ConnectionString = config.ConnectionString,
+            Processor = () => { return new MyProcessor(); },
             Name = config.Name,
-            Priority = QueuePriority.Medium,
         };
             
         foreach (var t in f.Tasks(setup))
