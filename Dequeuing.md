@@ -1,9 +1,5 @@
 ### Use Case
-Use the Dequeue classes to simplify your implementation of dequeuing; providing you with standard error and message handling.
-
-There are two actors for you to think about, the dequeue class which handles the actual dequeuing and de-serialization from the queue; and secondly a simple processing class to handle what you would like to do with the dequeued model.
-
-There are several ways to achieve dequeuing; but I would suggest looking at the Storage Dequeue Factory. This creates the queue, and then maintains dynamic frequency, batch sizing and number of threads polling. It is slightly more work to setup but the benefits are huge.
+There are several ways to achieve dequeuing; but I would suggest looking at the Dequeue Factory. This creates the queue, and then maintains dynamic frequency, batch sizing and number of threads polling.
 
 By using the factory, you are able to specify dynamic characteristics of the dequeuing; see the table below to understand the aspects of each priority.
 
@@ -43,36 +39,6 @@ public class Factory : ITaskFactory<Configuration>
         {
             yield return t;
         }
-    }
-}
-```
-#### [Storage Dequeue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
-```
-class MyDequeue : StorageDequeue<Model>
-{
-    public MyDequeue(string connectionString)
-        : base("queue", connectionString, new MyProcessor())
-    {
-    }
-}
-```
-#### [Storage Dequeue Batch](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
-```
-class MyDequeue : StorageDequeueBatch<Model>
-{
-    public MyDequeue(string connectionString)
-        : base("queue", connectionString, new MyProcessor(), 10)
-    {
-    }
-}
-```
-#### [Storage Dequeue Dynamic Batch Size](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
-```
-class MyDequeue : StorageDequeueBatchDynamic<Model>
-{
-    public MyDequeue(string connectionString)
-        : base("queue", connectionString, new MyProcessor())
-    {
     }
 }
 ```
