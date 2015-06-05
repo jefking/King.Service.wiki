@@ -9,13 +9,8 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 
 | | Low | Medium | High | Definition |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Throughput | 0.2/9mps | 1.4/114mps | 8.5/1568mps | Throughput rate (messages per second) |
-| Min/Max threads | 1/2 | 2/5 | 2/10 | Thread count |
-| Messages in queue | 1000 | 100 | 10 | When threshold is reached +/- threads |
-| Min/Max time (s) | 15/180 | 7/90 | 1/15 | Timing to poll queue |
-| Check scale every (m) | 4 | 2 | 1 | Frequency to check scale |
-| Back-off strategy | Linear | Exponential | Linear | The timing strategy for +/- frequency |
-| Batch size | Dynamic | Dynamic | Dynamic | Number of items to dequeue is based on duration of process |
+| Throughput | 0.2-9 mps | 1.4-114 mps | 8.5-1568mps | Throughput rate (messages per second) |
+| Cost | $0.01-0.02 | $0.01-0.09 | $0.02-0.89 | Approximate cost per month (per server) |
 
 ### Classes
 There are several ways to dequeue your data:
