@@ -10,7 +10,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 
 I have also created dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
 
-### [Sample Code](https://github.com/jefking/King.Service/tree/master/Worker/Queue)
+### [Sample Code](https://github.com/jefking/King.Service/tree/master/Demos/King.Service.CloudService.Role/Queue)
 
 ### [Dequeue Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/DequeueFactory.cs)
 ```
