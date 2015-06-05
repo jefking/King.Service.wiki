@@ -5,7 +5,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 
 | | Low | Medium | High | Definition |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Throughput | 0.2-9 mps | 1.4-114 mps | 8.5-1568 mps | Approximate throughput rate (messages per second) |
+| Throughput | 0.2-9 mps | 1.4-114 mps | 8.5-1568 mps | Approximate throughput rate (messages per second per server) |
 | Cost | $0.01-$0.02 | $0.01-$0.09 | $0.02-$0.89 | Approximate cost per month (per server) |
 
 I have also created dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
