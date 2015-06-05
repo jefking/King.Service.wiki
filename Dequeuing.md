@@ -31,36 +31,7 @@ Dequeue and DequeueBatch/DequeueBatchDynamic are generic; they are meant to be e
 Storage Queues. I have also created dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
 
 ### [Sample Code](https://github.com/jefking/King.Service/tree/master/Worker/Queue)
-#### [Storage Dequeue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
-```
-class MyDequeue : StorageDequeue<Model>
-{
-    public MyDequeue(string connectionString)
-        : base("queue", connectionString, new MyProcessor())
-    {
-    }
-}
-```
-#### [Storage Dequeue Batch](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
-```
-class MyDequeue : StorageDequeueBatch<Model>
-{
-    public MyDequeue(string connectionString)
-        : base("queue", connectionString, new MyProcessor(), 10)
-    {
-    }
-}
-```
-#### [Storage Dequeue Dynamic Batch Size](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
-```
-class MyDequeue : StorageDequeueBatchDynamic<Model>
-{
-    public MyDequeue(string connectionString)
-        : base("queue", connectionString, new MyProcessor())
-    {
-    }
-}
-```
+
 ### [Storage Dequeue Factory](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageQueueAutoScaler.cs)
 #### [Setup](https://github.com/jefking/King.Service/blob/master/King.Service/Data/Model/QueueSetup.cs)
 ```
@@ -90,6 +61,36 @@ public class Factory : ITaskFactory<Configuration>
         {
             yield return t;
         }
+    }
+}
+```
+#### [Storage Dequeue](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeue.cs)
+```
+class MyDequeue : StorageDequeue<Model>
+{
+    public MyDequeue(string connectionString)
+        : base("queue", connectionString, new MyProcessor())
+    {
+    }
+}
+```
+#### [Storage Dequeue Batch](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatch.cs)
+```
+class MyDequeue : StorageDequeueBatch<Model>
+{
+    public MyDequeue(string connectionString)
+        : base("queue", connectionString, new MyProcessor(), 10)
+    {
+    }
+}
+```
+#### [Storage Dequeue Dynamic Batch Size](https://github.com/jefking/King.Service/blob/master/King.Service/Data/StorageDequeueBatchDynamic.cs)
+```
+class MyDequeue : StorageDequeueBatchDynamic<Model>
+{
+    public MyDequeue(string connectionString)
+        : base("queue", connectionString, new MyProcessor())
+    {
     }
 }
 ```
