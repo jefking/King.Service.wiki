@@ -15,6 +15,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 | Check scale every (m) | 4 | 2 | 1 | Frequency to check scale |
 | Back-off strategy | Linear | Exponential | Linear | The timing strategy for +/- frequency |
 | Batch size | Dynamic | Dynamic | Dynamic | Number of items to dequeue is based on duration of process |
+| Max throughput | 0.13mps | 0.71mps | 0.1mps | Maximum throughput rate |
 
 ### Classes
 There are several ways to dequeue your data:
