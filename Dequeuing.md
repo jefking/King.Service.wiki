@@ -20,7 +20,7 @@ public class Factory : ITaskFactory<Configuration>
     {
         var f = new DequeueFactory(config.ConnectionString);
 
-        foreach (var t in f.Tasks(config.Name, () => { return new MyProcessor(); }))
+        foreach (var t in f.Tasks(config.Name, () => { return new Processor(); }))
         {
             yield return t;
         }
