@@ -18,9 +18,13 @@ public class Factory : ITaskFactory<Configuration>
 {
     public IEnumerable<IRunnable> Tasks(Configuration config)
     {
-        var f = new DequeueFactory("Connection String");
-
-        foreach (var t in f.Tasks("Queue Name", ()=>{return new Processor();}))
+        var factSetup = new QueueSetupProcessor<CompanyProcessor, CompanyModel>()
+        {
+            Name = config.SlowQueueName,
+        };
+            
+        var f = new DequeueFactory(config.ConnectionString);
+        foreach (var t in f.Tasks(new [] { scalableSetup, dynamicSetup, factSetup } ))
         {
             yield return t;
         }
