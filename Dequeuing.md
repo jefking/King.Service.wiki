@@ -8,7 +8,7 @@ By using the factory, you are able to specify dynamic characteristics of the deq
 | Throughput | 0.2-9 | 0.5-102.4 | 8.5-800 | Approx. throughput rate (msgs per second per server) |
 | Cost | $0.01-$0.02 | $0.01-$0.43 | $0.02-$21.65 | Approx. cost per month (per server) |
 
-I have also created dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
+There is also dequeuing for Service Bus check out: [King.Service.ServiceBus](https://github.com/jefking/King.Service.ServiceBus).
 
 ### [Sample Code](https://github.com/jefking/King.Service/tree/master/Demos/King.Service.CloudService.Role/Queue)
 
