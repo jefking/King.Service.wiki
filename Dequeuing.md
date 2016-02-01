@@ -18,17 +18,12 @@ public class Factory : ITaskFactory<Configuration>
 {
     public IEnumerable<IRunnable> Tasks(Configuration config)
     {
-        var setup = new QueueSetupProcessor<Processor, Model>()
-        {
-            Priority = QueuePriority.Medium,
-            Name = "queue-name",
-        };
-            
+        var tasks = List<IRunnable>();
+
         var f = new DequeueFactory("Connection String");
-        foreach (var t in f.Tasks(setup))
-        {
-            yield return t;
-        }
+        tasks.AddRange(f.Dequeue<CompanyProcessor, CompanyModel>("queue-name", QueuePriority.Medium));
+
+        return tasks;
     }
 }
 ```
