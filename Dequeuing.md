@@ -23,7 +23,7 @@ public class Factory : ITaskFactory<Configuration>
     }
 }
 ```
-Or
+#### Sharded Queue
 ```
 public class Factory : ITaskFactory<Configuration>
 {
