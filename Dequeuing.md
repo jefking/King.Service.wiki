@@ -19,7 +19,7 @@ public class Factory : ITaskFactory<Configuration>
     public IEnumerable<IRunnable> Tasks(Configuration config)
     {
         var f = new DequeueFactory("Connection String");
-        return f.Dequeue<CompanyProcessor, CompanyModel>("queue-name", QueuePriority.Medium);
+        return f.Dequeue<CompanyProcessor, CompanyModel>("queue-name", QueuePriority.Low);
     }
 }
 ```
