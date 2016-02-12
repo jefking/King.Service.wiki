@@ -40,4 +40,4 @@ public class WorkerRole : RoleEntryPoint
     }
 }
 ```
-* not ready to run a Worker Role? Run your services as part of your Web Site as a Web Job.
+* not ready to run a Worker Role? Run your services as part of your Web Site as a [Web Job](https://github.com/jefking/King.Service/wiki/WebJob).
