@@ -18,7 +18,7 @@ Role Task Manager needs to be run in your worker role.
 ```
 public class WorkerRole : RoleEntryPoint
 {
-    private RoleTaskManager<object> manager = new RoleTaskManager<object>(new Factory());
+    private IRoleTaskManager<Configuration> manager = new RoleTaskManager<Configuration>(new Factory());
 
     public override void Run()
     {
