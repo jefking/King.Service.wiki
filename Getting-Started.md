@@ -3,7 +3,7 @@ Add all of your tasks into the Task Factory for the Role Task Manager to run.
 ```
 class Factory : ITaskFactory<Configuration>
 {
-    public override IEnumerable<IRunnable> Tasks(Configuration config)
+    public IEnumerable<IRunnable> Tasks(Configuration config)
     {
         // Initialization Task(s)
         yield return new InitTask();
