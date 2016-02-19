@@ -1,9 +1,9 @@
 ### [Initialize Tasks](https://github.com/jefking/King.Service/blob/master/Worker/Factory.cs)
 Add all of your tasks into the Task Factory for the Role Task Manager to run.
 ```
-class Factory : TaskFactory
+class Factory : ITaskFactory<Configuration>
 {
-    public override IEnumerable<IRunnable> Tasks(object passthrough)
+    public override IEnumerable<IRunnable> Tasks(Configuration config)
     {
         // Initialization Task(s)
         yield return new InitTask();
