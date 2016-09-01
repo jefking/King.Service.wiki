@@ -49,4 +49,4 @@ class MyTask : IDynamicRuns
 **Linear**
 ![Adaptive Task Linear](https://raw.githubusercontent.com/jefking/King.Service/master/Diagrams/AdaptiveLinear.png)
 
-You can now [Auto-Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaling) your adaptive tasks!
+You can now [Auto-Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaler) your adaptive tasks!
