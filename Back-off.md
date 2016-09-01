@@ -51,4 +51,4 @@ class MyTask : IDynamicRuns
 **Linear**
 ![Backoff Task Linear](https://raw.githubusercontent.com/jefking/King.Service/master/Diagrams/BackoffLinear.png)
 
-You can now [Auto-Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaling) your backoff tasks!
+You can now [Auto-Scale](https://github.com/jefking/King.Service/wiki/Auto-Scaler) your backoff tasks!
