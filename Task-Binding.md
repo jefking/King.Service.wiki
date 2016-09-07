@@ -2,7 +2,7 @@
 Create classes that can be bound to, when the tasks are being loaded up.
 
 ## Factory
-Add the Task Finder Factory to your Role Task Manager, to emit tasks based on the attributes placed on your code. Note that the Configuration class below should be a class within the dll/exe that you have attribute based tasks in.
+Add the Task Finder Factory to your Role Task Manager, to emit tasks based on the attributes placed on your code. Note that the Configuration class below should be a class within the library that you have attribute based tasks in.
 ```
 new RoleTaskManager<Configuration>(new TaskFinderFactory<Configuration>());
 ```
@@ -11,7 +11,7 @@ new RoleTaskManager<Configuration>(new TaskFinderFactory<Configuration>());
 If you have code that you want to run once on load, this is the easiest way to get that code to fire once.
 ```
 [Initialize]
-public void InitializeDataStore()
+public void Initialize()
 {
 }
 ```
