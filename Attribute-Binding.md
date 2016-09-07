@@ -22,7 +22,7 @@ public void Recurring()
 }
 ```
 
-## Dynamic
+## Runs Between
 This is for tasks which will change their frequency depending on if work was done. When work is consistent they will run at the fastest; if there is no work being done, they will gradually back off.
 ```
 [RunsBetween(1, 500)]
