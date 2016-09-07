@@ -13,31 +13,24 @@ If you have code that you want to run once on load, this is the easiest way to g
 [Initialize]
 public void InitializeDataStore()
 {
-    Trace.TraceInformation("Initialize.");
 }
 ```
 
 ## Runs Every
 This is a recurring task that will happen every X number of seconds.
 ```
-[RunsEvery()]
+[RunsEvery(10)]
 public void Recurring()
 {
-    Trace.TraceInformation("Working.");
 }
 ```
 
-## Dyanmic
+## Dynamic
 This is for tasks which will change their frequency depending on if work was done. When work is consistent they will run at the fastest; if there is no work being done, they will gradually back off.
 ```
-[RunsBetween()]
+[RunsBetween(1, 500)]
 public bool Dynamic()
 {
-    var random = new Random();
-    var workWasDone = (random.Next() % 2) == 0;
-
-    Trace.TraceInformation("Work was done: {0}", workWasDone);
-
-    return workWasDone;
+    return true;
 }
 ```
