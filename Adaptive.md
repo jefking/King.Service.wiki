@@ -1,7 +1,7 @@
 ### Use Case
 The adaptive task increments or decrements frequency one step at a time. When the task is run it returns either true or false which signals to step up or down. This provides scale that slowly gets faster or slower.
 
-### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Adaptive.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/King.Service.Demo/Tasks/Adaptive.cs)
 #### [Adaptive Task](https://github.com/jefking/King.Service/blob/master/King.Service/AdaptiveTask.cs)
 ```
 class MyTask : AdaptiveTask
