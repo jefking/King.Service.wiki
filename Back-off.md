@@ -1,7 +1,7 @@
 ### Use Case
 The back off task scales back when there is no work to be done, as soon as work is done it changes its timing to the highest frequency.
 
-### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Backoff.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/King.Service.Demo/Tasks/Backoff.cs)
 #### [Backoff Task](https://github.com/jefking/King.Service/blob/master/King.Service/BackoffTask.cs)
 ```
 class MyTask : BackoffTask
