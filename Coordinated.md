@@ -4,7 +4,7 @@ The coordinated task allows you to have a task run on one server instance at a t
 ### Dependency
 The Coordination of this task happens in Azure Table Storage, this is where the worker roles mark the status of tasks.
 
-### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/Coordinated.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/King.Service.Demo/Tasks/Coordinated.cs)
 #### [Coordinated Task](https://github.com/jefking/King.Service/blob/master/King.Service/CoordinatedTask.cs)
 ```
 class MyTask : CoordinatedTask
