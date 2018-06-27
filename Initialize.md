@@ -1,7 +1,7 @@
 ### Use Case
 The initialize task will run once; this is perfect for setting up your compute environment, like creating a queue to ensure that it is available.
 
-### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/InitTask.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/King.Service.Demo/Tasks/InitTask.cs)
 #### [Initialization Task](https://github.com/jefking/King.Service/blob/master/King.Service/InitializeTask.cs)
 ```
 class MyTask : InitializeTask
