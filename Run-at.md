@@ -4,7 +4,7 @@ The run at task is designed to run a task at a specified time daily on one machi
 ### Dependency
 See [Coordinated Task](https://github.com/jefking/King.Service/wiki/Coordinated)
 
-### [Sample Code](https://github.com/jefking/King.Service/blob/master/Worker/OnceDaily.cs)
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/King.Service.Demo/Tasks/OnceDaily.cs)
 #### [Run At](https://github.com/jefking/King.Service/blob/master/King.Service/RunAtTask.cs)
 ```
 class MyTask : RunAtTask
