@@ -4,6 +4,7 @@ Add the Task Finder Factory to your Role Task Manager, to emit tasks based on th
 new RoleTaskManager<Configuration>(new TaskFinderFactory<Configuration>());
 ```
 
+### [Sample Code](https://github.com/jefking/King.Service/blob/master/King.Service.Demo/Tasks/AttributeBasedTasks.cs)
 ## Initialization
 If you have code that you want to run once on load, this is the easiest way to get that code to fire once.
 ```
