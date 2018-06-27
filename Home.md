@@ -14,7 +14,6 @@
  + Batches of messages
  + Shards for high throughput
  + Variable timing for cost saving
-+ And much more! [View Wiki](https://github.com/jefking/King.Service/wiki)
 + [Service Bus](https://github.com/jefking/King.Service.ServiceBus)
 
 ### [NuGet](https://www.nuget.org/packages/King.Service)
