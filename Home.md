@@ -21,4 +21,7 @@
 PM> Install-Package King.Service
 ```
 
+### CI
+[![Build status](https://dev.azure.com/jefkin/oss/_apis/build/status/King.Service)](https://dev.azure.com/jefkin/oss/_build/latest?definitionId=12)
+
 Contributions are always welcome. If you have find any issues, please report them to the [Github Issues Tracker](https://github.com/jefking/King.Service/issues).
