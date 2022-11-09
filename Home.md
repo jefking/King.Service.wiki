@@ -1,4 +1,4 @@
-### Task scheduling for Azure on Windows
+### Task scheduling for .NET core
 + Plugs into Azure compute services
 + Auto-Scale workloads within your server
 + Tasks to initialize your environment
